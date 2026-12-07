@@ -29,6 +29,6 @@ Users are legally required to dump and use only their own legally acquired game 
 ## Credits
 * Original XenDroid project by **[rfandango](https://github.com/rfandango)**.
 ## Discord 
-https://discord.gg/NkVPBtUw9
+https://discord.gg/TbcR49RSW
 ## Youtube
 https://www.youtube.com/@EUGENGTT
